@@ -33,4 +33,4 @@ jobs:
           context: infra/paperclip
           file: infra/paperclip/Dockerfile
           push: ${{ github.event_name != 'pull_request' }}
-          tags: ghcr.io/man0l/paperclip:2026.1106.0-pg17
+          tags: ghcr.io/man0l/paperclip:2026.1221.0-pg17
