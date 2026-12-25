@@ -5,7 +5,7 @@
 # This layer adds only postgresql-client-17 (Debian trixie's major, matching
 # the paperclip-db postgres:17 server). Bump BASE_TAG together with the
 # compose pin; nothing else is changed.
-ARG BASE_TAG=2026.1106.0
+ARG BASE_TAG=2026.1221.0
 FROM ghcr.io/paperclipai/paperclip:${BASE_TAG}
 USER root
 RUN apt-get update \
